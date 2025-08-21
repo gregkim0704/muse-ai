@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUSE-AI - 감정 기반 음악 프롬프트 생성기</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="logo-icon">🎵</span>
+                <h1>MUSE-AI</h1>
+            </div>
+            <p class="subtitle">당신의 감정을 위한 프롬프트 작곡가</p>
+        </header>
+
+        <main>
+            <section class="emotion-selector">
+                <h2>오늘 당신의 마음은 어떤 색인가요?</h2>
+                <p class="description">하나 이상의 감정을 선택하여 작곡을 시작하세요.</p>
+                
+                <div class="emotion-grid">
+                    <button class="emotion-btn" data-emotion="joy" data-color="#FFD700">기쁨</button>
+                    <button class="emotion-btn" data-emotion="melancholy" data-color="#4A90E2">슬픔</button>
+                    <button class="emotion-btn" data-emotion="anger" data-color="#E74C3C">분노</button>
+                    <button class="emotion-btn" data-emotion="hope" data-color="#2ECC71">희망</button>
+                    <button class="emotion-btn" data-emotion="fear" data-color="#95A5A6">공허함</button>
+                    <button class="emotion-btn" data-emotion="anxiety" data-color="#9B59B6">불안</button>
+                    <button class="emotion-btn" data-emotion="peace" data-color="#1ABC9C">평온</button>
+                    <button class="emotion-btn" data-emotion="fatigue" data-color="#34495E">피로</button>
+                </div>
+            </section>
+
+            <section class="emotion-mixer">
+                <h3>당신의 감정 믹스</h3>
+                <div class="selected-emotions"></div>
+                <div class="intensity-controls"></div>
+            </section>
+
+            <section class="style-selector">
+                <h3>음악 스타일 선택</h3>
+                <div class="style-grid">
+                    <button class="style-btn" data-style="acoustic">어쿠스틱</button>
+                    <button class="style-btn" data-style="electronic">일렉트로닉</button>
+                    <button class="style-btn" data-style="classical">클래식</button>
+                    <button class="style-btn" data-style="jazz">재즈</button>
+                    <button class="style-btn" data-style="rock">록</button>
+                    <button class="style-btn" data-style="ambient">앰비언트</button>
+                </div>
+            </section>
+
+            <section class="prompt-generator">
+                <button id="generateBtn" class="generate-btn">프롬프트 생성하기</button>
+                
+                <div class="prompt-results" id="promptResults">
+                    <div class="prompt-section">
+                        <h4>🇰🇷 한국어 프롬프트</h4>
+                        <div class="prompt-box" id="koreanPrompt"></div>
+                        <button class="copy-btn" data-target="koreanPrompt">복사</button>
+                    </div>
+                    
+                    <div class="prompt-section">
+                        <h4>🇺🇸 English Prompt</h4>
+                        <div class="prompt-box" id="englishPrompt"></div>
+                        <button class="copy-btn" data-target="englishPrompt">복사</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
